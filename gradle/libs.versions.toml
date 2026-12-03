@@ -10,4 +10,4 @@ kotlin = "2.4.10-RC2"
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 intellij-platform = { id = "org.jetbrains.intellij.platform", version = "2.20.1" }
 changelog = { id = "org.jetbrains.changelog", version = "2.5.0" }
-jvm-wrapper = { id = "me.filippov.gradle.jvm.wrapper", version = "0.16.0" }
+jvm-wrapper = { id = "me.filippov.gradle.jvm.wrapper", version = "0.17.0" }
