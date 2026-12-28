@@ -1,5 +1,6 @@
 <!--
 SPDX-FileCopyrightText: 2018-2026 Friedrich von Never <friedrich@fornever.me>
+SPDX-FileCopyrightText: 2026 file-link-executor contributors <https://github.com/ForNeVeR/file-link-executor>
 
 SPDX-License-Identifier: MIT
 -->
@@ -12,6 +13,8 @@ This plugin will search through console output (including test output) for `file
 ![Run console screenshot][docs.screenshot]
 
 For executable files, they will be started, and the program output will be shown in the **Run** tool window.
+
+By default, starting a command leaves the current tool window active. To switch to **Run** automatically, enable **Activate the Run tool window when a command starts** under **Settings | Advanced Settings | File Link Executor**.
 
 For directory links, it will open the directories in a local file manager.
 

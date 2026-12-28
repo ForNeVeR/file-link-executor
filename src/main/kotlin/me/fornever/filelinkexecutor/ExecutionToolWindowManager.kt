@@ -1,4 +1,5 @@
 // SPDX-FileCopyrightText: 2022 Friedrich von Never <friedrich@fornever.me>
+// SPDX-FileCopyrightText: 2026 file-link-executor contributors <https://github.com/ForNeVeR/file-link-executor>
 //
 // SPDX-License-Identifier: MIT
 
@@ -13,6 +14,7 @@ import com.intellij.execution.ui.RunContentManager
 import com.intellij.openapi.Disposable
 import com.intellij.openapi.components.Service
 import com.intellij.openapi.components.service
+import com.intellij.openapi.options.advanced.AdvancedSettings
 import com.intellij.openapi.project.Project
 import com.intellij.openapi.ui.MessageType
 import com.intellij.openapi.wm.ToolWindowBalloonShowOptions
@@ -46,7 +48,7 @@ class ExecutionToolWindowManager(
     @RequiresEdt
     fun addTab(process: OSProcessHandler, console: ExecutionConsole, tabName: String): RunContentDescriptor {
         val contentDescriptor = RunContentDescriptor(console, process, console.component, tabName).apply {
-            isActivateToolWindowWhenAdded = false
+            isActivateToolWindowWhenAdded = AdvancedSettings.getBoolean("file.link.executor.activate.run.tool.window")
         }
 
         runContentManager.value.showRunContent(

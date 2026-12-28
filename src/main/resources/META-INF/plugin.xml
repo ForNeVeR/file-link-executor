@@ -1,5 +1,6 @@
 <!--
 SPDX-FileCopyrightText: 2018-2022 Friedrich von Never <friedrich@fornever.me>
+SPDX-FileCopyrightText: 2026 file-link-executor contributors <https://github.com/ForNeVeR/file-link-executor>
 
 SPDX-License-Identifier: MIT
 -->
@@ -19,5 +20,7 @@ SPDX-License-Identifier: MIT
 
     <extensions defaultExtensionNs="com.intellij">
         <consoleFilterProvider implementation="me.fornever.filelinkexecutor.CommandLinkProvider" order="first" />
+        <advancedSetting id="file.link.executor.activate.run.tool.window" default="false"
+                         bundle="messages.FileLinkExecutorBundle" groupKey="group.advanced.settings.file.link.executor" />
     </extensions>
 </idea-plugin>
