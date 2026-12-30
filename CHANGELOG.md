@@ -1,5 +1,6 @@
 <!--
 SPDX-FileCopyrightText: 2022-2026 Friedrich von Never <friedrich@fornever.me>
+SPDX-FileCopyrightText: 2026 file-link-executor contributors <https://github.com/ForNeVeR/file-link-executor>
 
 SPDX-License-Identifier: MIT
 -->
@@ -9,6 +10,10 @@ Changelog
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+### Added
+- [#38](https://github.com/ForNeVeR/file-link-executor/issues/38): An option to activate the **Run** tool window when a command starts. It is disabled by default.
 
 ## [1.3.0] - 2026-11-17
 ### Changed
